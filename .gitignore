@@ -1,0 +1,72 @@
+# ==============================================================================
+# eSchool SaaS v1.11.0 - Root .gitignore
+# Excludes secrets, dependencies, build caches, and oversized update/media zips.
+# ==============================================================================
+
+# --- Environment & Secrets ---
+**/.env
+**/.env.*
+**/.env.example
+**/storage/*.key
+**/storage/installed
+**/storage/logs/*.log
+**/storage/app/collective-migration/
+**/storage/app/update_files/
+**/storage/framework/cache/data/
+**/storage/framework/sessions/*
+!**/storage/framework/sessions/.gitignore
+**/storage/framework/views/*.php
+
+# --- Vendor Firebase Configs (regenerate per environment) ---
+**/google-services.json
+**/GoogleService-Info.plist
+**/lib/firebase_options.dart
+**/firebase.json
+**/firebase_app_id_file.json
+
+# --- PHP / Composer / Laravel ---
+**/vendor/
+**/public/storage
+**/public/hot
+**/.phpunit.result.cache
+
+# --- Node.js / Next.js / Docusaurus ---
+**/node_modules/
+**/.next/
+**/out/
+**/build/
+**/.docusaurus/
+**/*.tsbuildinfo
+**/next-env.d.ts
+**/npm-debug.log*
+**/yarn-error.log*
+
+# --- Flutter / Dart / Android / iOS ---
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.pub-cache/
+**/.pub/
+**/.fvm/
+**/.gradle/
+**/android/build/
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/ios/Pods/
+**/ios/Flutter/.last_build_id
+**/lib/generated_plugin_registrant.dart
+**/flutter_*.log
+
+# --- Oversized Update Archives & Demo Videos ---
+Admin Panel Code/Updates/*.zip
+eSchool-SaaS-Doc-main/static/video/
+
+# --- IDE & OS ---
+.DS_Store
+**/.DS_Store
+**/.idea/
+**/.vscode/
+*.iml
+*.log
